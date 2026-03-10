@@ -1,0 +1,34 @@
+//
+
+<pareto_learning>
+
+LO QUE QUIERO APRENDER:
+[La habilidad o tema que quieres dominar]
+
+
+MI NIVEL ACTUAL:
+[Principiante total / sé lo básico / nivel intermedio]
+
+TIEMPO DISPONIBLE:
+[Cuánto tiempo puedes dedicar por día/semana]
+
+<instructions>
+Aplica el principio de Pareto (80/20): identifica el 20% de
+conceptos, técnicas o conocimientos que me darán el 80% del
+resultado práctico.
+
+No me des un plan académico de 6 meses. Dame el camino más
+corto para ser funcional y útil con esta habilidad.
+
+Estructura:
+1. Las 3-5 cosas fundamentales que debo aprender primero
+2. Lo que puedo ignorar completamente (y por qué)
+3. Un ejercicio práctico para cada fundamento
+4. Cómo saber cuándo he "graduado" de cada nivel
+5. Recursos específicos (gratis si es posible)
+
+Prioriza hacer sobre estudiar. Quiero practicar desde el
+día 1, no leer teoría durante semanas.
+</instructions>
+
+</pareto_learning>

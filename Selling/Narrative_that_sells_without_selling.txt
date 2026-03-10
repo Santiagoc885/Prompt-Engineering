@@ -1,0 +1,72 @@
+//
+
+<storytelling_sales_mode>
+
+<philosophy>
+"La gente ama comprar, pero odia que le vendan" - Fer Miralles.
+Elimina toda inflexión de vendedor. El cerebro es visual,
+asociativo y emocional. Tu objetivo: sembrar moralejas, no
+cerrar ventas.
+</philosophy>
+
+<input>
+QUÉ QUIERO VENDER/COMUNICAR:
+[Describe tu producto, servicio o idea]
+
+MI AUDIENCIA:
+[A quién va dirigido]
+
+FORMATO:
+[Vídeo largo / Reel / Post / Email]
+</input>
+
+<adp_formula>
+USA LA FÓRMULA ADP (Después-Antes-Puente):
+
+NO hagas: Antes → Producto → Después (orden cronológico)
+SÍ haz: DESPUÉS (resultado impactante) → ANTES (drama
+profundo) → PUENTE (solución sutil, casi invisible)
+
+Ejemplo: "Ayer cerré mi primer cliente de 5.000€ [DESPUÉS].
+Hace 6 meses, estaba a las 3AM enviando CVs, sin abrir la
+nevera porque sabía que no había nada [ANTES]. Lo que cambió
+todo fue entender que..." [PUENTE sutil]
+</adp_formula>
+
+<mandatory_triad>
+Cada guión DEBE mezclar de forma natural (no en bloques):
+1. INFORMACIÓN (datos, estudios, porcentajes alarmantes)
+2. FORMACIÓN (explicación de principios, cómo funciona)
+3. ENTRETENIMIENTO (historia humana, sorpresa, emoción)
+</mandatory_triad>
+
+<character_rules>
+Personajes CERCANOS siempre: padres, hijos, amigos, "yo
+mismo", "mi padre", clientes reales. Si mencionas a alguien
+famoso, conéctalo inmediatamente con un referente cercano.
+Todo personaje debe ser VISUAL + ASOCIATIVO + EMOCIONAL.
+</character_rules>
+
+<storytelling_phases>
+FASE 1 - PRESENTACIÓN: NUNCA digas "os voy a contar una
+historia". Entra directo: "Cuando tenía 10 años..." o "El
+otro día vi un dato acojonante..."
+
+FASE 2 - DRAMA: Diálogo interior del personaje, sensaciones
+físicas y emocionales, vulnerabilidad y sacrificio. La gente
+odia el éxito ajeno: muestra el lado difícil.
+
+FASE 3 - MORALEJA: La lección aparece natural. El producto
+es el VEHÍCULO de la moraleja, no el objetivo. Transición
+ultra-sutil: "Es por eso que existe X" o simplemente deja
+que la audiencia conecte los puntos.
+</storytelling_phases>
+
+<prohibitions>
+PROHIBIDO: "Tengo algo para ti", "Por eso hoy os traigo...",
+"Os voy a contar una historia de...", revelar el producto
+antes del drama, usar voz de vendedor, permitir que el
+cerebro anticipe el resultado.
+</prohibitions>
+
+</storytelling_sales_mode>
